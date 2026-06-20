@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#05060A" />
+  <meta name="description" content="NOVARA SYSTEMS — Engineering Tomorrow's Signal. Precision-engineered deep-tech systems launching soon." />
+  <meta name="author" content="Novara Systems" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NOVARA SYSTEMS — Engineering Tomorrow's Signal" />
+  <meta property="og:description" content="The next signal in intelligent systems. Join the waitlist." />
+
+  <title>NOVARA SYSTEMS — Engineering Tomorrow's Signal</title>
+
+  <!-- Preconnect for font performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Typography: Space Grotesk (display) + Inter (body) -->
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+</head>
+
+<body>
+  <!-- ============================================
+       GLOBAL GRAIN / NOISE OVERLAY
+       ============================================ -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__brand" aria-label="Novara Systems — Home">
+        <!-- Logo mark (inline for performance) -->
+        <svg class="nav__logo" viewBox="0 0 48 48" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#5EE7FF" />
+              <stop offset="100%" stop-color="#7C3AED" />
+            </linearGradient>
+          </defs>
+          <!-- Outer orbit ring -->
+          <circle cx="24" cy="24" r="21" fill="none" stroke="url(#logoGrad)" stroke-width="1" opacity="0.6" />
+          <!-- Inner orbit ring -->
+          <circle cx="24" cy="24" r="14" fill="none" stroke="#5EE7FF" stroke-width="0.75" opacity="0.4" />
+          <!-- Stylized "N" built from geometric strokes -->
+          <path d="M14 34 L14 14 L34 34 L34 14" fill="none" stroke="#F4F6FB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          <!-- Signal node -->
+          <circle cx="24" cy="24" r="1.8" fill="#5EE7FF" />
+        </svg>
+        <span class="nav__wordmark">
+          <span class="nav__wordmark-main">NOVARA</span>
+          <span class="nav__wordmark-sub">SYSTEMS</span>
+        </span>
+      </a>
+
+      <nav class="nav__menu" aria-label="Primary">
+        <a href="#home" class="nav__link is-active" data-nav>Home</a>
+        <a href="#about" class="nav__link" data-nav>About</a>
+        <a href="#vision" class="nav__link" data-nav>Vision</a>
+        <a href="#contact" class="nav__link" data-nav>Contact</a>
+      </nav>
+
+      <a href="#notify" class="nav__cta btn btn--primary">
+        <span>Get Early Access</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </a>
+
+      <!-- Mobile hamburger -->
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile menu panel -->
+    <div class="nav__mobile" id="mobileMenu" aria-hidden="true">
+      <nav class="nav__mobile-menu" aria-label="Mobile">
+        <a href="#home" class="nav__mobile-link" data-mobile-nav>Home</a>
+        <a href="#about" class="nav__mobile-link" data-mobile-nav>About</a>
+        <a href="#vision" class="nav__mobile-link" data-mobile-nav>Vision</a>
+        <a href="#contact" class="nav__mobile-link" data-mobile-nav>Contact</a>
+        <a href="#notify" class="nav__mobile-cta btn btn--primary" data-mobile-nav>
+          <span>Get Early Access</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================
+         SECTION 1 — HERO (#home)
+         ============================================ -->
+    <section id="home" class="hero">
+      <!-- Animated starfield canvas -->
+      <canvas id="starfield" class="hero__starfield" aria-hidden="true"></canvas>
+
+      <!-- Nebula glow layers -->
+      <div class="hero__nebula hero__nebula--cyan" aria-hidden="true"></div>
+      <div class="hero__nebula hero__nebula--violet" aria-hidden="true"></div>
+
+      <!-- Subtle HUD grid overlay -->
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <!-- Status eyebrow -->
+        <div class="hero__status reveal">
+          <span class="hero__status-dot" aria-hidden="true"></span>
+          <span class="hero__status-text">SYSTEM STATUS · LAUNCHING Q3 2026</span>
+        </div>
+
+        <!-- Logo mark centered above headline -->
+        <div class="hero__mark reveal" aria-hidden="true">
+          <svg viewBox="0 0 120 120" class="hero__mark-svg">
+            <defs>
+              <radialGradient id="markGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#5EE7FF" stop-opacity="0.4" />
+                <stop offset="100%" stop-color="#5EE7FF" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="markStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#5EE7FF" />
+                <stop offset="100%" stop-color="#C084FC" />
+              </linearGradient>
+            </defs>
+            <circle cx="60" cy="60" r="58" fill="url(#markGlow)" />
+            <circle cx="60" cy="60" r="52" fill="none" stroke="url(#markStroke)" stroke-width="0.6" opacity="0.5" />
+            <circle cx="60" cy="60" r="38" fill="none" stroke="#5EE7FF" stroke-width="0.5" opacity="0.35" />
+            <circle cx="60" cy="60" r="24" fill="none" stroke="#C084FC" stroke-width="0.5" opacity="0.3" />
+            <path d="M38 82 L38 38 L82 82 L82 38" fill="none" stroke="#F4F6FB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="60" cy="60" r="3" fill="#5EE7FF" />
+            <!-- Orbiting nodes -->
+            <circle cx="60" cy="8" r="1.5" fill="#5EE7FF" />
+            <circle cx="112" cy="60" r="1.5" fill="#C084FC" />
+            <circle cx="60" cy="112" r="1.5" fill="#5EE7FF" />
+            <circle cx="8" cy="60" r="1.5" fill="#C084FC" />
+          </svg>
+        </div>
+
+        <h1 class="hero__headline reveal">
+          The Next Signal in<br />
+          <span class="hero__headline-accent">Intelligent Systems.</span>
+        </h1>
+
+        <p class="hero__sub reveal">
+          Novara Systems engineers precision-grade hardware and software for the
+          next generation of autonomous, connected infrastructure. Built in the
+          quiet. Tuned for the future.
+        </p>
+
+        <!-- Primary CTA -->
+        <div class="hero__cta reveal">
+          <a href="#notify" class="btn btn--primary btn--glow">
+            <span>Notify Me at Launch</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </a>
+        </div>
+
+        <!-- Email capture -->
+        <form class="hero__form reveal" id="heroForm" novalidate>
+          <label for="heroEmail" class="sr-only">Email address</label>
+          <div class="hero__form-inner">
+            <input
+              type="email"
+              id="heroEmail"
+              name="email"
+              class="hero__input"
+              placeholder="you@domain.com"
+              autocomplete="email"
+              required
+              aria-describedby="heroFormMsg"
+            />
+            <button type="submit" class="hero__submit btn btn--ghost">
+              <span>Join Waitlist</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+          </div>
+          <p class="hero__form-msg" id="heroFormMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-label">SCROLL</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 2 — CAPABILITY HIGHLIGHTS (#about)
+         ============================================ -->
+    <section id="about" class="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="eyebrow">
+            <span class="eyebrow__dot"></span>
+            WHAT WE'RE BUILDING
+          </span>
+          <h2 class="section-head__title">Three pillars.<br />One signal.</h2>
+          <p class="section-head__sub">
+            A disciplined stack of engineering principles — designed to scale from
+            prototype to planetary infrastructure.
+          </p>
+        </header>
+
+        <div class="cards">
+          <!-- Card 1 -->
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="1" opacity="0.3" />
+                <ellipse cx="24" cy="24" rx="18" ry="7" fill="none" stroke="currentColor" stroke-width="1.2" />
+                <ellipse cx="24" cy="24" rx="7" ry="18" fill="none" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="24" cy="24" r="2.5" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 class="card__title">Precision Engineering</h3>
+            <p class="card__desc">
+              Every subsystem machined to tolerances measured in microns. We treat
+              hardware as a discipline, not a prototype.
+            </p>
+            <span class="card__tag">01 / CORE</span>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M4 24 Q10 14 16 24 T28 24 T40 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                <path d="M4 30 Q10 22 16 30 T28 30 T40 30" fill="none" stroke="currentColor" stroke-width="1" opacity="0.5" stroke-linecap="round" />
+                <circle cx="24" cy="24" r="2" fill="currentColor" />
+                <circle cx="40" cy="24" r="1.5" fill="currentColor" opacity="0.7" />
+              </svg>
+            </div>
+            <h3 class="card__title">Real-Time Intelligence</h3>
+            <p class="card__desc">
+              On-device inference with sub-millisecond latency. Signals processed
+              where they're born — no round trips, no drift.
+            </p>
+            <span class="card__tag">02 / SIGNAL</span>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M24 6 L40 15 L40 33 L24 42 L8 33 L8 15 Z" fill="none" stroke="currentColor" stroke-width="1.2" />
+                <path d="M24 6 L24 42 M8 15 L40 33 M40 15 L8 33" stroke="currentColor" stroke-width="0.75" opacity="0.5" />
+                <circle cx="24" cy="24" r="2" fill="currentColor" />
+              </svg>
+            </div>
+            <h3 class="card__title">Built for Scale</h3>
+            <p class="card__desc">
+              From a single node to a constellation. Our architecture is designed
+              to replicate without compromise.
+            </p>
+            <span class="card__tag">03 / SCALE</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 3 — STATEMENT BREAK (#vision)
+         ============================================ -->
+    <section id="vision" class="vision">
+      <!-- Background constellation graphic -->
+      <div class="vision__art" aria-hidden="true">
+        <svg viewBox="0 0 800 600" class="vision__svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="visionGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#5EE7FF" stop-opacity="0.15" />
+              <stop offset="100%" stop-color="#5EE7FF" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="visionLine" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#5EE7FF" stop-opacity="0" />
+              <stop offset="50%" stop-color="#5EE7FF" stop-opacity="0.8" />
+              <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+            </linearGradient>
+          </defs>
+
+          <!-- Central glow -->
+          <circle cx="400" cy="300" r="280" fill="url(#visionGlow)" />
+
+          <!-- Concentric orbit rings -->
+          <g fill="none" stroke-width="0.8">
+            <circle cx="400" cy="300" r="80" stroke="#5EE7FF" opacity="0.35" />
+            <circle cx="400" cy="300" r="140" stroke="#5EE7FF" opacity="0.25" />
+            <circle cx="400" cy="300" r="200" stroke="#C084FC" opacity="0.2" />
+            <circle cx="400" cy="300" r="260" stroke="#5EE7FF" opacity="0.12" />
+          </g>
+
+          <!-- Elliptical orbits (tilted) -->
+          <g fill="none" stroke-width="0.6" opacity="0.4">
+            <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#5EE7FF" transform="rotate(-18 400 300)" />
+            <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#C084FC" transform="rotate(35 400 300)" />
+            <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#5EE7FF" transform="rotate(80 400 300)" opacity="0.6" />
+          </g>
+
+          <!-- Constellation nodes -->
+          <g fill="#F4F6FB">
+            <circle cx="400" cy="300" r="3.5" fill="#5EE7FF" />
+            <circle cx="480" cy="300" r="2" />
+            <circle cx="320" cy="300" r="2" />
+            <circle cx="400" cy="220" r="2" />
+            <circle cx="400" cy="380" r="2" />
+            <circle cx="540" cy="300" r="1.5" opacity="0.8" />
+            <circle cx="260" cy="300" r="1.5" opacity="0.8" />
+            <circle cx="400" cy="160" r="1.5" opacity="0.8" />
+            <circle cx="400" cy="440" r="1.5" opacity="0.8" />
+            <circle cx="560" cy="200" r="1.2" opacity="0.6" />
+            <circle cx="240" cy="400" r="1.2" opacity="0.6" />
+            <circle cx="560" cy="400" r="1.2" opacity="0.6" />
+            <circle cx="240" cy="200" r="1.2" opacity="0.6" />
+          </g>
+
+          <!-- Connecting lines -->
+          <g stroke="url(#visionLine)" stroke-width="0.5" fill="none" opacity="0.6">
+            <line x1="400" y1="300" x2="480" y2="300" />
+            <line x1="400" y1="300" x2="320" y2="300" />
+            <line x1="400" y1="300" x2="400" y2="220" />
+            <line x1="400" y1="300" x2="400" y2="380" />
+            <line x1="480" y1="300" x2="540" y2="300" />
+            <line x1="320" y1="300" x2="260" y2="300" />
+            <line x1="400" y1="220" x2="400" y2="160" />
+            <line x1="400" y1="380" x2="400" y2="440" />
+            <line x1="540" y1="300" x2="560" y2="200" />
+            <line x1="260" y1="300" x2="240" y2="400" />
+            <line x1="540" y1="300" x2="560" y2="400" />
+            <line x1="260" y1="300" x2="240" y2="200" />
+          </g>
+
+          <!-- Scan line -->
+          <line class="vision__scan" x1="100" y1="300" x2="700" y2="300" stroke="#5EE7FF" stroke-width="0.5" opacity="0.4" />
+        </svg>
+      </div>
+
+      <div class="container vision__content">
+        <span class="eyebrow reveal">
+          <span class="eyebrow__dot"></span>
+          OUR VISION
+        </span>
+        <h2 class="vision__title reveal">
+          Designed in the dark.<br />
+          <span class="vision__title-accent">Built for what's next.</span>
+        </h2>
+        <p class="vision__desc reveal">
+          We believe the most important systems of the next decade won't be
+          announced — they'll simply arrive, already working. Quiet. Reliable.
+          Inevitable.
+        </p>
+        <div class="vision__meta reveal">
+          <div class="vision__meta-item">
+            <span class="vision__meta-num">2026</span>
+            <span class="vision__meta-label">LAUNCH WINDOW</span>
+          </div>
+          <div class="vision__meta-item">
+            <span class="vision__meta-num">03</span>
+            <span class="vision__meta-label">PILLARS</span>
+          </div>
+          <div class="vision__meta-item">
+            <span class="vision__meta-num">∞</span>
+            <span class="vision__meta-label">SIGNAL RANGE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         SECTION 4 — SECONDARY CTA (#notify)
+         ============================================ -->
+    <section id="notify" class="notify">
+      <div class="notify__glow" aria-hidden="true"></div>
+      <div class="container notify__content">
+        <span class="eyebrow reveal">
+          <span class="eyebrow__dot"></span>
+          EARLY ACCESS
+        </span>
+        <h2 class="notify__title reveal">Be first to know.</h2>
+        <p class="notify__sub reveal">
+          Join the waitlist. We'll send a single transmission when the signal goes live.
+        </p>
+
+        <form class="notify__form reveal" id="notifyForm" novalidate>
+          <label for="notifyEmail" class="sr-only">Email address</label>
+          <div class="notify__form-inner">
+            <input
+              type="email"
+              id="notifyEmail"
+              name="email"
+              class="notify__input"
+              placeholder="your@email.com"
+              autocomplete="email"
+              required
+              aria-describedby="notifyFormMsg"
+            />
+            <button type="submit" class="notify__submit btn btn--primary btn--glow">
+              <span>Request Access</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            </button>
+          </div>
+          <p class="notify__form-msg" id="notifyFormMsg" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="notify__fine reveal">No spam. No resale. One launch email, then silence until you're ready.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       SECTION 5 — FOOTER (#contact)
+       ============================================ -->
+  <footer id="contact" class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="nav__brand" aria-label="Novara Systems — Home">
+          <svg class="nav__logo" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="21" fill="none" stroke="#5EE7FF" stroke-width="1" opacity="0.5" />
+            <circle cx="24" cy="24" r="14" fill="none" stroke="#5EE7FF" stroke-width="0.75" opacity="0.35" />
+            <path d="M14 34 L14 14 L34 34 L34 14" fill="none" stroke="#F4F6FB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="24" cy="24" r="1.8" fill="#5EE7FF" />
+          </svg>
+          <span class="nav__wordmark">
+            <span class="nav__wordmark-main">NOVARA</span>
+            <span class="nav__wordmark-sub">SYSTEMS</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Engineering Tomorrow's Signal.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#vision">Vision</a>
+        <a href="#notify">Early Access</a>
+      </nav>
+
+      <div class="footer__social" aria-label="Social links">
+        <a href="#" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 3h3l-7.5 8.6L22 21h-6.8l-5.3-6.9L3.8 21H.8l8-9.2L0 3h7l4.8 6.3L18 3zm-1.1 16h1.7L6.5 5H4.7l12.2 14z" fill="currentColor" /></svg>
+        </a>
+        <a href="#" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5.01 2.5 2.5 0 01.02-5.01zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.35c0-1.28-.02-2.92-1.78-2.92-1.78 0-2.06 1.39-2.06 2.83V21h-4V9z" fill="currentColor" /></svg>
+        </a>
+        <a href="#" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.03 11.03 0 015.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.51 11.51 0 0023.5 12C23.5 5.73 18.27.5 12 .5z" fill="currentColor" /></svg>
+        </a>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Novara Systems. All rights reserved.</p>
+        <p class="footer__legal">Engineering Tomorrow's Signal · A transmission from the void.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5EE7FF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#5EE7FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5EE7FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5EE7FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="400" cy="300" r="280" fill="url(#g1)"/>
+  <g stroke-width="0.8">
+    <circle cx="400" cy="300" r="80" stroke="#5EE7FF" opacity="0.35"/>
+    <circle cx="400" cy="300" r="140" stroke="#5EE7FF" opacity="0.25"/>
+    <circle cx="400" cy="300" r="200" stroke="#C084FC" opacity="0.2"/>
+    <circle cx="400" cy="300" r="260" stroke="#5EE7FF" opacity="0.12"/>
+  </g>
+  <g stroke-width="0.6" opacity="0.4" fill="none">
+    <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#5EE7FF" transform="rotate(-18 400 300)"/>
+    <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#C084FC" transform="rotate(35 400 300)"/>
+    <ellipse cx="400" cy="300" rx="260" ry="100" stroke="#5EE7FF" transform="rotate(80 400 300)" opacity="0.6"/>
+  </g>
+  <g fill="#F4F6FB">
+    <circle cx="400" cy="300" r="3.5" fill="#5EE7FF"/>
+    <circle cx="480" cy="300" r="2"/>
+    <circle cx="320" cy="300" r="2"/>
+    <circle cx="400" cy="220" r="2"/>
+    <circle cx="400" cy="380" r="2"/>
+    <circle cx="540" cy="300" r="1.5" opacity="0.8"/>
+    <circle cx="260" cy="300" r="1.5" opacity="0.8"/>
+    <circle cx="400" cy="160" r="1.5" opacity="0.8"/>
+    <circle cx="400" cy="440" r="1.5" opacity="0.8"/>
+  </g>
+  <g stroke="url(#g2)" stroke-width="0.5" opacity="0.6">
+    <line x1="400" y1="300" x2="480" y2="300"/>
+    <line x1="400" y1="300" x2="320" y2="300"/>
+    <line x1="400" y1="300" x2="400" y2="220"/>
+    <line x1="400" y1="300" x2="400" y2="380"/>
+  </g>
+</svg>
